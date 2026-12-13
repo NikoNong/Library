@@ -2,8 +2,33 @@
   "project": "ANANKE（天命之轮）European War VI: Purgatory 美术重绘 R2",
   "total_batches": 65,
   "total_images": 1165,
-  "completed_batches": 0,
-  "completed_images": 0,
+  "completed_batches": 2,
+  "completed_images": 16,
   "updated_at": "2026-12-13",
-  "batches": []
+  "batches": [
+    {
+      "batch_id": "R01",
+      "title": "首批招募对照",
+      "count": 12,
+      "scope": "王庄轻兵 (unit_410001) 至 迦太基象队 (unit_411501)",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R01.zip",
+      "preview_url": "./previews/R01_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R01.md",
+      "sha256": "828b43fd7fbeee42901ea78290c57f241f16af49164cb22d8fbeb9a7c3410312",
+      "size_human": "20.90 MB"
+    },
+    {
+      "batch_id": "P01",
+      "title": "战场人物（首批）",
+      "count": 4,
+      "scope": "斯特拉托克勒斯 (54654) 至 索西比乌斯 (55394)",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P01.zip",
+      "preview_url": "./previews/P01_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P01.md",
+      "sha256": "9e0a36922197091ced39b39e0859c07e4cec62617764da4f5289d2fbb268349e",
+      "size_human": "6.66 MB"
+    }
+  ]
 }
