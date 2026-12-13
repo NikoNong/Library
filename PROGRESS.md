@@ -1,10 +1,10 @@
 # ANANKE（天命之轮）R2 美术重绘全量进度与如实记录总表
 
 - **工单基准**：`逐图工单.csv`（R2 唯一有效清单：65 批、1,165 张独立主图）
-- **已 100% 整批完成并验收封包**：**13 批（`R01`、`R02`、`R03`、`R04`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P12`），共 162 张独立主图**
+- **已 100% 整批完成并验收封包**：**16 批（`R01`、`R02`、`R03`、`R04`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P09`、`P10`、`P11`、`P12`），共 207 张独立主图**
 - **阶段制作中**：当前已生成的阶段批次均已 100% 补齐并封包转正（零半成品挂账）
-- **剩余待出图数量**：**1003 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
-- **本轮更新状态**：已整批验收并上线 R04（17 张）、P07（15 张）、P08（15 张），累计正式交付 13 批共 162 张独立主图，正持续推进 P09、P10、P11 等后续批次。
+- **剩余待出图数量**：**958 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
+- **本轮更新状态**：已整批验收并上线 P09（15 张）、P10（15 张）、P11（15 张），至此 R2 工单内全部人物立绘与剧情插画批次（P01–P12，共 146 张）已 100% 全部完成封包！累计正式交付 16 批共 207 张独立主图，正持续推进 R05–R53 地区兵种招募横图。
 
 ## 已正式交付批次清单
 
@@ -22,4 +22,7 @@
 | **P06** | 战场人物（波利克拉底 (54461) 至 卡雷斯 (54652)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P06.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P06.zip) | `f1c51de348791fba` | [sources/P06.md](./sources/P06.md) |
 | **P07** | 战场人物（忒阿根尼 (54653) 至 英吉奥梅鲁斯 (55060)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P07.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P07.zip) | `a1cdde42a75263d3` | [sources/P07.md](./sources/P07.md) |
 | **P08** | 战场人物（卢修斯·奎埃图斯 (55105) 至 阿尔西诺伊三世 (55395)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P08.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P08.zip) | `36d1fe88e4914f8a` | [sources/P08.md](./sources/P08.md) |
+| **P09** | 战场人物（安条克三世 (55399) 至 提格兰内斯 (55612)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P09.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P09.zip) | `394859715bc8811e` | [sources/P09.md](./sources/P09.md) |
+| **P10** | 战场人物（塔拉斯统帅 (55658) 至 阿萨德斯 (56210)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P10.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P10.zip) | `3bafe8ca66ce02af` | [sources/P10.md](./sources/P10.md) |
+| **P11** | 战场人物（人物收官批）（提比略 (56257) 至 阿班图斯 (57293)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P11.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P11.zip) | `e92fcbbfc067da40` | [sources/P11.md](./sources/P11.md) |
 | **P12** | 南宋襄阳城头剧情插画（story/yangg.png（中央 1092×724 实画 + 四周规定透明边）） | 1 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG（中央 1092×724） | [ANANKE-R2-P12.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P12.zip) | `d0569a519bfc3fdd` | [sources/P12.md](./sources/P12.md) |

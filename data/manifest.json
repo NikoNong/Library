@@ -2,8 +2,8 @@
   "project": "ANANKE（天命之轮）European War VI: Purgatory 美术重绘 R2",
   "total_batches": 65,
   "total_images": 1165,
-  "completed_batches": 13,
-  "completed_images": 162,
+  "completed_batches": 16,
+  "completed_images": 207,
   "updated_at": "2026-12-13",
   "batches": [
     {
@@ -149,6 +149,42 @@
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P08.md",
       "sha256": "36d1fe88e4914f8a41ed2533851c8f826268801a5e5cf311c89895c895e50924",
       "size_human": "23.16 MB"
+    },
+    {
+      "batch_id": "P09",
+      "title": "战场人物",
+      "count": 15,
+      "scope": "安条克三世 (55399) 至 提格兰内斯 (55612)（15 张）",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P09.zip",
+      "preview_url": "./previews/P09_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P09.md",
+      "sha256": "394859715bc8811e021a5fe43ae6cfbc7eb915fa7c1e09c4e5419c15c806ce75",
+      "size_human": "21.51 MB"
+    },
+    {
+      "batch_id": "P10",
+      "title": "战场人物",
+      "count": 15,
+      "scope": "塔拉斯统帅 (55658) 至 阿萨德斯 (56210)（15 张）",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P10.zip",
+      "preview_url": "./previews/P10_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P10.md",
+      "sha256": "3bafe8ca66ce02afdf1117ee305eb078854b2885785470c6f926afe34e50a42b",
+      "size_human": "21.24 MB"
+    },
+    {
+      "batch_id": "P11",
+      "title": "战场人物（人物收官批）",
+      "count": 15,
+      "scope": "提比略 (56257) 至 阿班图斯 (57293)（15 张）",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P11.zip",
+      "preview_url": "./previews/P11_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P11.md",
+      "sha256": "e92fcbbfc067da405ef80489b53f78144d348b2d0092ee873f9015ed6ad2da99",
+      "size_human": "23.29 MB"
     },
     {
       "batch_id": "P12",
