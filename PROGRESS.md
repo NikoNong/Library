@@ -1,10 +1,10 @@
 # ANANKE（天命之轮）R2 美术重绘全量进度与如实记录总表
 
 - **工单基准**：`逐图工单.csv`（R2 唯一有效清单：65 批、1,165 张独立主图）
-- **已 100% 整批完成并验收封包**：**34 批（`R01`、`R02`、`R03`、`R04`、`R05`、`R06`、`R07`、`R08`、`R09`、`R10`、`R11`、`R12`、`R13`、`R14`、`R15`、`R16`、`R17`、`R18`、`R19`、`R20`、`R21`、`R22`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P09`、`P10`、`P11`、`P12`），共 566 张独立主图**
+- **已 100% 整批完成并验收封包**：**37 批（`R01`、`R02`、`R03`、`R04`、`R05`、`R06`、`R07`、`R08`、`R09`、`R10`、`R11`、`R12`、`R13`、`R14`、`R15`、`R16`、`R17`、`R18`、`R19`、`R20`、`R21`、`R22`、`R23`、`R24`、`R25`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P09`、`P10`、`P11`、`P12`），共 626 张独立主图**
 - **阶段制作中**：当前已生成的阶段批次均已 100% 补齐并封包转正（零半成品挂账）
-- **剩余待出图数量**：**599 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
-- **本轮更新状态**：已完成 R20、R21、R22 三批（晚期罗马帝国军区、古印度波鲁斯与塔克西拉王国、两汉西域都护与长史府丝路使团共 60 张招募横图）独立手绘重制、双档无字盲测质检与封包发布；累计正式交付 34 / 65 批（批次过半）、566 / 1,165 张独立主图（P01–P12 全 146 张已收官，招募横图已完成 R01–R22 共 420 张），持续推进 R23–R53。
+- **剩余待出图数量**：**539 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
+- **本轮更新状态**：已完成 R23、R24、R25 三批（帕提亚与亚美尼亚、新巴比伦与哈斯蒙尼犹太、埃及第二十与二十六王朝共 60 张招募横图）独立手绘重制、双档无字盲测质检与封包发布；累计正式交付 37 / 65 批、626 / 1,165 张独立主图（全工单总图数与总批次双双过半！P01–P12 全 146 张已收官，招募横图已完成 R01–R25 共 480 张），持续推进 R26–R53。
 
 ## 已正式交付批次清单
 
@@ -32,6 +32,9 @@
 | **R20** | 地区兵种招募横图 · 晚期罗马帝国多瑙巴尔干军团与高卢帕尔米拉防区（unit_410320 至 unit_410339） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R20.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R20.zip) | `7902d609cea943b7` | [sources/R20.md](./sources/R20.md) |
 | **R21** | 地区兵种招募横图 · 古印度西北与恒河流域（波鲁斯与塔克西拉王国）（unit_410340 至 unit_410359） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R21.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R21.zip) | `2f03dc40e6ff1af4` | [sources/R21.md](./sources/R21.md) |
 | **R22** | 地区兵种招募横图 · 西汉西域都护先遣使团与东汉西域长史府丝路使团（unit_410360 至 unit_410379） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R22.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R22.zip) | `fc12eee7009584df` | [sources/R22.md](./sources/R22.md) |
+| **R23** | 地区兵种招募横图 · 帕提亚阿尔萨息帝国与亚美尼亚阿尔塔瓦兹德王国（unit_410380 至 unit_410399） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R23.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R23.zip) | `5f93d52048ea319b` | [sources/R23.md](./sources/R23.md) |
+| **R24** | 地区兵种招募横图 · 两河与黎凡特（新巴比伦迦勒底帝国与犹太哈斯蒙尼辖境）（unit_410400 至 unit_410419） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R24.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R24.zip) | `e2588f9dcdd36901` | [sources/R24.md](./sources/R24.md) |
+| **R25** | 地区兵种招募横图 · 尼罗河谷（埃及第二十王朝与塞易斯第二十六王朝）（unit_410420 至 unit_410439） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R25.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R25.zip) | `99645ebab18c541a` | [sources/R25.md](./sources/R25.md) |
 | **P01** | 战场人物（首批）（斯特拉托克勒斯 (54654) 至 索西比乌斯 (55394)） | 4 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P01.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P01.zip) | `9e0a36922197091c` | [sources/P01.md](./sources/P01.md) |
 | **P02** | 剧情人物（伯纳德·劳·蒙哥马利 (3882) 至 海因里希 (12751)，含范天顺、牛富） | 6 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P02.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P02.zip) | `a890e3e9017174c3` | [sources/P02.md](./sources/P02.md) |
 | **P03** | 战场人物（朱巴一世 (54001) 至 普雷佩劳斯 (54027)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P03.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P03.zip) | `c8f7b4a76d2cd367` | [sources/P03.md](./sources/P03.md) |
