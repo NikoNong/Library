@@ -2,8 +2,8 @@
   "project": "ANANKE（天命之轮）European War VI: Purgatory 美术重绘 R2",
   "total_batches": 65,
   "total_images": 1165,
-  "completed_batches": 4,
-  "completed_images": 23,
+  "completed_batches": 5,
+  "completed_images": 38,
   "updated_at": "2026-12-13",
   "batches": [
     {
@@ -53,6 +53,18 @@
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P12.md",
       "sha256": "d0569a519bfc3fdd5a197de21d52e5112e459062d5ea050a02a558bccaf4d7ed",
       "size_human": "1.92 MB"
+    },
+    {
+      "batch_id": "P03",
+      "title": "战场人物",
+      "count": 15,
+      "scope": "朱巴一世 (54001) 至 普雷佩劳斯 (54027)（15 张）",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P03.zip",
+      "preview_url": "./previews/P03_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P03.md",
+      "sha256": "c8f7b4a76d2cd367c10c4f8abb5eacd7143d0a94dca7aa480b8c2b84e7664751",
+      "size_human": "20.66 MB"
     }
   ]
 }
