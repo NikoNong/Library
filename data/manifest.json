@@ -2,8 +2,8 @@
   "project": "ANANKE（天命之轮）European War VI: Purgatory 美术重绘 R2",
   "total_batches": 65,
   "total_images": 1165,
-  "completed_batches": 10,
-  "completed_images": 115,
+  "completed_batches": 13,
+  "completed_images": 162,
   "updated_at": "2026-12-13",
   "batches": [
     {
@@ -41,6 +41,18 @@
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R03.md",
       "sha256": "2f8a3c28dae1959a972cf13d416178fe467cec8ce8d550f6b64b1d7d125bf163",
       "size_human": "32.28 MB"
+    },
+    {
+      "batch_id": "R04",
+      "title": "地区兵种横图（晚青铜时代）",
+      "count": 17,
+      "scope": "村社征丁 (unit_410000) 至 王室座船 (unit_410019)（17 张）",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R04.zip",
+      "preview_url": "./previews/R04_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R04.md",
+      "sha256": "5c0280c9c48de8b9aa49aec1fd5d087b116b6fd8e6e8fcbbdc5700da62a2a261",
+      "size_human": "36.10 MB"
     },
     {
       "batch_id": "P01",
@@ -113,6 +125,30 @@
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P06.md",
       "sha256": "f1c51de348791fba58859c97fbd673cbf13a458248fc113b8000721b6aacbd91",
       "size_human": "21.56 MB"
+    },
+    {
+      "batch_id": "P07",
+      "title": "战场人物",
+      "count": 15,
+      "scope": "忒阿根尼 (54653) 至 英吉奥梅鲁斯 (55060)（15 张）",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P07.zip",
+      "preview_url": "./previews/P07_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P07.md",
+      "sha256": "a1cdde42a75263d385033182e83f5e88a818d1231201e0933cecaf9a65ff73a4",
+      "size_human": "21.97 MB"
+    },
+    {
+      "batch_id": "P08",
+      "title": "战场人物",
+      "count": 15,
+      "scope": "卢修斯·奎埃图斯 (55105) 至 阿尔西诺伊三世 (55395)（15 张）",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P08.zip",
+      "preview_url": "./previews/P08_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P08.md",
+      "sha256": "36d1fe88e4914f8a41ed2533851c8f826268801a5e5cf311c89895c895e50924",
+      "size_human": "23.16 MB"
     },
     {
       "batch_id": "P12",
