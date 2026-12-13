@@ -109,6 +109,7 @@
       <button class="filter-btn" data-filter="P">人物立绘与剧情插画 (P01–P12)</button>
     </div>
     <div id="grid" class="batch-grid"></div>
+    <div id="wip-wrap" style="margin-top:28px"></div>
   </main>
   <script>
     let allBatches = [];
@@ -147,6 +148,25 @@
       document.getElementById('st-pct').textContent = pct + '%';
       document.getElementById('st-bar').style.width = pct + '%';
       render();
+      if (d.wip_batch) {
+        const w = d.wip_batch;
+        document.getElementById('wip-wrap').innerHTML = `
+          <h3 style="color:var(--gold);font-size:1.05rem;margin-bottom:12px">阶段存档（如实记录，未计入上方正式整批完成总数）</h3>
+          <div class="batch-card" style="max-width:520px;border-style:dashed">
+            <div class="batch-head">
+              <span class="batch-id">${w.batch_id} · ${w.title}</span>
+              <span class="badge" style="background:rgba(201,162,95,0.18);color:var(--gold-bright);border-color:var(--gold)">阶段备份 · ${w.count} 张</span>
+            </div>
+            ${w.preview_url ? `<a href="${w.preview_url}" target="_blank"><img class="batch-preview" src="${w.preview_url}" alt="${w.batch_id}"/></a>` : ''}
+            <div class="batch-body">
+              <div class="meta">范围：${w.scope}<br/>说明：${w.spec}</div>
+              <div class="actions">
+                <a class="btn btn-sec" href="${w.zip_url}">下载阶段备份 ZIP</a>
+                <a class="btn btn-sec" href="${w.sources_url}" target="_blank">阶段考据表</a>
+              </div>
+            </div>
+          </div>`;
+      }
     });
     document.querySelectorAll('.filter-btn').forEach(btn => {
       btn.addEventListener('click', () => {
