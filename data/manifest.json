@@ -2,8 +2,8 @@
   "project": "ANANKE（天命之轮）European War VI: Purgatory 美术重绘 R2",
   "total_batches": 65,
   "total_images": 1165,
-  "completed_batches": 16,
-  "completed_images": 207,
+  "completed_batches": 19,
+  "completed_images": 267,
   "updated_at": "2026-12-13",
   "batches": [
     {
@@ -53,6 +53,42 @@
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R04.md",
       "sha256": "5c0280c9c48de8b9aa49aec1fd5d087b116b6fd8e6e8fcbbdc5700da62a2a261",
       "size_human": "36.10 MB"
+    },
+    {
+      "batch_id": "R05",
+      "title": "地区兵种横图（青铜时代山海与湖居部族）",
+      "count": 20,
+      "scope": "氏族征丁 (unit_410020) 至 盟誓首舟 (unit_410039)（20 张）",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R05.zip",
+      "preview_url": "./previews/R05_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R05.md",
+      "sha256": "5a60fb7d3ffa7a0542b74dbf294b4f41390a363431d9f270a87d645c1d4838d7",
+      "size_human": "41.84 MB"
+    },
+    {
+      "batch_id": "R06",
+      "title": "地区兵种横图（青铜时代爱琴海岛与吕基亚海岬）",
+      "count": 20,
+      "scope": "港镇征丁 (unit_410040) 至 船队首舰 (unit_410059)（20 张）",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R06.zip",
+      "preview_url": "./previews/R06_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R06.md",
+      "sha256": "7fb4015681a465fccabc27b435c9b8fa32d9ab20e1506817cb88da9d1170387c",
+      "size_human": "40.90 MB"
+    },
+    {
+      "batch_id": "R07",
+      "title": "地区兵种横图（古风至古典希腊城邦）",
+      "count": 20,
+      "scope": "公民征丁 (unit_410060) 至 将领座舰 (unit_410079)（20 张）",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R07.zip",
+      "preview_url": "./previews/R07_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R07.md",
+      "sha256": "265a22b958b88c297c0e45e2151df1be05248358eea09c33df9cff39eb43c5c1",
+      "size_human": "43.34 MB"
     },
     {
       "batch_id": "P01",
