@@ -2,8 +2,8 @@
   "project": "ANANKE（天命之轮）European War VI: Purgatory 美术重绘 R2",
   "total_batches": 65,
   "total_images": 1165,
-  "completed_batches": 7,
-  "completed_images": 69,
+  "completed_batches": 10,
+  "completed_images": 115,
   "updated_at": "2026-12-13",
   "batches": [
     {
@@ -29,6 +29,18 @@
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R02.md",
       "sha256": "8432809f70733fbf7085890b649aa10b4b63602f37b4ff5021a72c0557760db2",
       "size_human": "30.46 MB"
+    },
+    {
+      "batch_id": "R03",
+      "title": "基础新增兵种横图",
+      "count": 16,
+      "scope": "卡里亚精锐三列舰 (unit_400023) 至 底比斯神圣步兵团 (unit_400038)（16 张）",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R03.zip",
+      "preview_url": "./previews/R03_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R03.md",
+      "sha256": "2f8a3c28dae1959a972cf13d416178fe467cec8ce8d550f6b64b1d7d125bf163",
+      "size_human": "32.28 MB"
     },
     {
       "batch_id": "P01",
@@ -77,6 +89,30 @@
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P04.md",
       "sha256": "6103d696d2494b613ffe989e418d52df0af534a1908e343d764ebcd4242588eb",
       "size_human": "20.46 MB"
+    },
+    {
+      "batch_id": "P05",
+      "title": "战场人物",
+      "count": 15,
+      "scope": "墨曾提乌斯 (54341) 至 奥洛伊特斯 (54457)（15 张）",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P05.zip",
+      "preview_url": "./previews/P05_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P05.md",
+      "sha256": "d2af28ba957da870649db62bdd1eb1701424636ace0aea92f6138f80903c20c7",
+      "size_human": "21.27 MB"
+    },
+    {
+      "batch_id": "P06",
+      "title": "战场人物",
+      "count": 15,
+      "scope": "波利克拉底 (54461) 至 卡雷斯 (54652)（15 张）",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P06.zip",
+      "preview_url": "./previews/P06_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P06.md",
+      "sha256": "f1c51de348791fba58859c97fbd673cbf13a458248fc113b8000721b6aacbd91",
+      "size_human": "21.56 MB"
     },
     {
       "batch_id": "P12",
