@@ -2,8 +2,8 @@
   "project": "ANANKE（天命之轮）European War VI: Purgatory 美术重绘 R2",
   "total_batches": 65,
   "total_images": 1165,
-  "completed_batches": 2,
-  "completed_images": 16,
+  "completed_batches": 4,
+  "completed_images": 23,
   "updated_at": "2026-12-13",
   "batches": [
     {
@@ -29,6 +29,30 @@
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P01.md",
       "sha256": "9e0a36922197091ced39b39e0859c07e4cec62617764da4f5289d2fbb268349e",
       "size_human": "6.66 MB"
+    },
+    {
+      "batch_id": "P02",
+      "title": "剧情人物",
+      "count": 6,
+      "scope": "伯纳德·劳·蒙哥马利 (3882) 至 海因里希 (12751)，含范天顺、牛富",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P02.zip",
+      "preview_url": "./previews/P02_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P02.md",
+      "sha256": "a890e3e9017174c36c2d926cf2dbbda7a0cf41663fdec34bd9745b01f2b00a5f",
+      "size_human": "8.38 MB"
+    },
+    {
+      "batch_id": "P12",
+      "title": "南宋襄阳城头剧情插画",
+      "count": 1,
+      "scope": "story/yangg.png（中央 1092×724 实画 + 四周规定透明边）",
+      "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG（中央 1092×724）",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P12.zip",
+      "preview_url": "./previews/P12_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P12.md",
+      "sha256": "d0569a519bfc3fdd5a197de21d52e5112e459062d5ea050a02a558bccaf4d7ed",
+      "size_human": "1.92 MB"
     }
   ]
 }
