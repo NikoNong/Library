@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANANKE（天命之轮）R2 美术重绘交付与下载中心</title>
+  <style>
+    :root {
+      --bg: #141210;
+      --panel: #1f1b17;
+      --panel-2: #28231d;
+      --border: #43392e;
+      --gold: #c9a25f;
+      --gold-bright: #e4c283;
+      --text: #ece4d7;
+      --muted: #a69b8a;
+      --ok: #5da370;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: "Noto Serif SC", "PingFang SC", "Microsoft YaHei", serif;
+      background: radial-gradient(circle at top, #252019 0%, var(--bg) 65%);
+      color: var(--text); line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 36px 24px 28px;
+      text-align: center;
+      background: rgba(20, 18, 16, 0.85);
+    }
+    h1 { margin: 0 0 8px; font-size: 1.85rem; color: var(--gold-bright); letter-spacing: 0.04em; }
+    .sub { color: var(--muted); font-size: 0.95rem; max-width: 820px; margin: 0 auto; }
+    main { max-width: 1240px; margin: 0 auto; padding: 28px 20px 64px; }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px; margin-bottom: 28px;
+    }
+    .stat-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+      padding: 16px 20px;
+    }
+    .stat-label { font-size: 0.82rem; color: var(--muted); }
+    .stat-val { font-size: 1.6rem; font-weight: 700; color: var(--gold-bright); margin-top: 4px; }
+    .progress-wrap {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+      padding: 14px 18px; margin-bottom: 28px;
+    }
+    .bar-bg { height: 10px; background: #100e0c; border-radius: 999px; overflow: hidden; margin-top: 8px; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #9d7739, var(--gold-bright)); width: 0%; transition: width 0.4s; }
+    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+    .filter-btn {
+      background: var(--panel); color: var(--text); border: 1px solid var(--border);
+      padding: 7px 15px; border-radius: 6px; cursor: pointer; font-size: 0.9rem;
+    }
+    .filter-btn.active, .filter-btn:hover { border-color: var(--gold); color: var(--gold-bright); background: var(--panel-2); }
+    .batch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 20px; }
+    .batch-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .batch-head {
+      padding: 14px 18px; border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; background: var(--panel-2);
+    }
+    .batch-id { font-weight: 700; color: var(--gold-bright); font-size: 1.1rem; }
+    .badge {
+      font-size: 0.76rem; padding: 2px 9px; border-radius: 999px;
+      background: rgba(93, 163, 112, 0.18); color: #8cd39e; border: 1px solid rgba(93, 163, 112, 0.4);
+    }
+    .batch-preview {
+      width: 100%; background: #12100e; border-bottom: 1px solid var(--border);
+      display: block; object-fit: cover; max-height: 240px; cursor: zoom-in;
+    }
+    .batch-body { padding: 14px 18px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .meta { font-size: 0.86rem; color: var(--muted); }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; padding-top: 8px; }
+    .btn {
+      text-decoration: none; font-size: 0.86rem; padding: 7px 13px; border-radius: 6px;
+      font-weight: 600; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-primary { background: var(--gold); color: #16130f; }
+    .btn-primary:hover { background: var(--gold-bright); }
+    .btn-sec { border: 1px solid var(--border); color: var(--text); background: var(--panel-2); }
+    .btn-sec:hover { border-color: var(--gold); color: var(--gold-bright); }
+    .empty { color: var(--muted); padding: 32px; text-align: center; border: 1px dashed var(--border); border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ANANKE（天命之轮）· R2 美术重绘交付下载页</h1>
+    <div class="sub">European War VI: Purgatory · 1,165 张独立主图（R01–R53 新增兵种招募横图 1,019 张 · P01–P11 人物立绘 145 张 · P12 襄阳城头剧情插画 1 张）</div>
+  </header>
+  <main>
+    <div class="stats">
+      <div class="stat-card"><div class="stat-label">已完成批次 / 总批次</div><div class="stat-val" id="st-batches">0 / 65</div></div>
+      <div class="stat-card"><div class="stat-label">已交付主图 / 总主图</div><div class="stat-val" id="st-images">0 / 1,165</div></div>
+      <div class="stat-card"><div class="stat-label">规格标准</div><div class="stat-val" style="font-size:1.05rem">1832×600 RGB / 1120×1200 RGBA</div></div>
+      <div class="stat-card"><div class="stat-label">最近更新时间</div><div class="stat-val" id="st-updated" style="font-size:1.15rem">-</div></div>
+    </div>
+    <div class="progress-wrap">
+      <div style="display:flex;justify-content:space-between;font-size:0.88rem">
+        <span>全量 R2 工单交付进度</span><span id="st-pct">0.0%</span>
+      </div>
+      <div class="bar-bg"><div class="bar-fill" id="st-bar"></div></div>
+    </div>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="ALL">全部已交付批次</button>
+      <button class="filter-btn" data-filter="R">招募横图批次 (R01–R53)</button>
+      <button class="filter-btn" data-filter="P">人物立绘与剧情插画 (P01–P12)</button>
+    </div>
+    <div id="grid" class="batch-grid"></div>
+  </main>
+  <script>
+    let allBatches = [];
+    let currentFilter = 'ALL';
+    function render() {
+      const grid = document.getElementById('grid');
+      const list = allBatches.filter(b => currentFilter === 'ALL' || b.batch_id.startsWith(currentFilter));
+      if (!list.length) {
+        grid.innerHTML = '<div class="empty">首批 R01 与 P01 正在制作与质检打包中，完成后将自动在此处展示并提供 ZIP 直链下载。</div>';
+        return;
+      }
+      grid.innerHTML = list.map(b => `
+        <div class="batch-card">
+          <div class="batch-head">
+            <span class="batch-id">${b.batch_id} · ${b.title}</span>
+            <span class="badge">已自检交付 · ${b.count} 张</span>
+          </div>
+          ${b.preview_url ? `<a href="${b.preview_url}" target="_blank"><img class="batch-preview" src="${b.preview_url}" alt="${b.batch_id} 缩略对照" loading="lazy"/></a>` : ''}
+          <div class="batch-body">
+            <div class="meta">范围：${b.scope}<br/>规格：${b.spec}<br/>SHA-256：<code>${(b.sha256 || '').slice(0, 16)}…</code>（${b.size_human || ''}）</div>
+            <div class="actions">
+              <a class="btn btn-primary" href="${b.zip_url}">下载 ${b.batch_id}.zip</a>
+              ${b.preview_url ? `<a class="btn btn-sec" href="${b.preview_url}" target="_blank">缩略对照图</a>` : ''}
+              ${b.sources_url ? `<a class="btn btn-sec" href="${b.sources_url}" target="_blank">考据与来源表</a>` : ''}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+    fetch('./data/manifest.json?t=' + Date.now()).then(r => r.json()).then(d => {
+      allBatches = d.batches || [];
+      document.getElementById('st-batches').textContent = `${d.completed_batches} / ${d.total_batches}`;
+      document.getElementById('st-images').textContent = `${d.completed_images} / ${d.total_images.toLocaleString()}`;
+      document.getElementById('st-updated').textContent = d.updated_at || '-';
+      const pct = ((d.completed_images / d.total_images) * 100).toFixed(1);
+      document.getElementById('st-pct').textContent = pct + '%';
+      document.getElementById('st-bar').style.width = pct + '%';
+      render();
+    });
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        render();
+      });
+    });
+  </script>
+</body>
+</html>
