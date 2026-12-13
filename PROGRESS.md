@@ -1,10 +1,10 @@
 # ANANKE（天命之轮）R2 美术重绘全量进度与如实记录总表
 
 - **工单基准**：`逐图工单.csv`（R2 唯一有效清单：65 批、1,165 张独立主图）
-- **已 100% 整批完成并验收封包**：**41 批（`R01`、`R02`、`R03`、`R04`、`R05`、`R06`、`R07`、`R08`、`R09`、`R10`、`R11`、`R12`、`R13`、`R14`、`R15`、`R16`、`R17`、`R18`、`R19`、`R20`、`R21`、`R22`、`R23`、`R24`、`R25`、`R26`、`R27`、`R28`、`R29`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P09`、`P10`、`P11`、`P12`），共 687 张独立主图**
+- **已 100% 整批完成并验收封包**：**45 批（`R01`、`R02`、`R03`、`R04`、`R05`、`R06`、`R07`、`R08`、`R09`、`R10`、`R11`、`R12`、`R13`、`R14`、`R15`、`R16`、`R17`、`R18`、`R19`、`R20`、`R21`、`R22`、`R23`、`R24`、`R25`、`R26`、`R27`、`R28`、`R29`、`R30`、`R31`、`R32`、`R33`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P09`、`P10`、`P11`、`P12`），共 765 张独立主图**
 - **阶段制作中**：当前已生成的阶段批次均已 100% 补齐并封包转正（零半成品挂账）
-- **剩余待出图数量**：**478 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
-- **本轮更新状态**：已完成第十一波 R26（利古里亚与伊利里亚 20 张）、R27（增补槽战车/有塔与无塔战象/五列舰 5 张）、R28（驻军骑兵第一组 18 张）、R29（驻军骑兵第二组 18 张）共 61 张独立主图封包上线；累计正式交付 41 / 65 批、687 / 1,165 张主图（完成度 59.0%），正继续推进 R30–R33 及后续批次。
+- **剩余待出图数量**：**400 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
+- **本轮更新状态**：已完成第十二波 R30（驻军骑兵与法老战车收官 18 张）、R31（晚青铜与古风专名兵种 20 张）、R32（古风至亚历山大专名兵种 20 张）、R33（亚历山大与继业者专名兵种 20 张）共 78 张独立主图封包上线；累计正式交付 45 / 65 批、765 / 1,165 张主图（完成度 65.7%），正继续推进 R34–R37 及后续批次。
 
 ## 已正式交付批次清单
 
@@ -39,6 +39,10 @@
 | **R27** | 增补槽特色战车、战象与五列战舰横图（青铜双轮战车 (unit_410501) 至 共和国五列舰 (unit_410505)（5 张）） | 5 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R27.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R27.zip) | `e3cec36dca9f2836` | [sources/R27.md](./sources/R27.md) |
 | **R28** | 驻军骑兵招募横图（希腊、马其顿、波斯、山国、布匿、北非、高卢）（城邦突骑 (unit_410609) 至 高卢近卫骑 (unit_410628)（18 张）） | 18 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R28.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R28.zip) | `61c428d9613fd7b6` | [sources/R28.md](./sources/R28.md) |
 | **R29** | 驻军骑兵招募横图（巴尔干、林地、草原、拉丁、共和国、罗马帝国）（巴尔干突骑 (unit_410630) 至 罗马游骑 (unit_410647)（18 张）） | 18 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R29.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R29.zip) | `ab48fbc8784ab030` | [sources/R29.md](./sources/R29.md) |
+| **R30** | 驻军骑兵与法老战车收官横图（晚罗、印、汉、帕、两河、埃及、伊利里亚）（野战突骑 (unit_410648) 至 群山游骑 (unit_410668)（18 张）） | 18 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R30.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R30.zip) | `cd1f5d7df22e839c` | [sources/R30.md](./sources/R30.md) |
+| **R31** | 本地专名兵种横图（晚青铜 BC 1185 与古风 BC 550）（阿开亚王卫 (unit_411001) 至 米利都轻盾 (unit_411020)（20 张）） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R31.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R31.zip) | `505cc541ec3cda17` | [sources/R31.md](./sources/R31.md) |
+| **R32** | 本地专名兵种横图（古风 BC 550、希波 BC 480 与亚历山大 BC 334）（科林斯舰兵 (unit_411021) 至 弗里吉亚骑 (unit_411040)（20 张）） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R32.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R32.zip) | `64ac02934889688f` | [sources/R32.md](./sources/R32.md) |
+| **R33** | 本地专名兵种横图（亚历山大 BC 334 与继业者争霸 BC 301）（腓尼基舰兵 (unit_411041) 至 罗得舰兵 (unit_411060)（20 张）） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R33.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R33.zip) | `c92dc9b62add3164` | [sources/R33.md](./sources/R33.md) |
 | **P01** | 战场人物（首批）（斯特拉托克勒斯 (54654) 至 索西比乌斯 (55394)） | 4 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P01.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P01.zip) | `9e0a36922197091c` | [sources/P01.md](./sources/P01.md) |
 | **P02** | 剧情人物（伯纳德·劳·蒙哥马利 (3882) 至 海因里希 (12751)，含范天顺、牛富） | 6 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P02.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P02.zip) | `a890e3e9017174c3` | [sources/P02.md](./sources/P02.md) |
 | **P03** | 战场人物（朱巴一世 (54001) 至 普雷佩劳斯 (54027)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P03.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P03.zip) | `c8f7b4a76d2cd367` | [sources/P03.md](./sources/P03.md) |
