@@ -1,10 +1,10 @@
 # ANANKE（天命之轮）R2 美术重绘全量进度与如实记录总表
 
 - **工单基准**：`逐图工单.csv`（R2 唯一有效清单：65 批、1,165 张独立主图）
-- **已 100% 整批完成并验收封包**：**28 批（`R01`、`R02`、`R03`、`R04`、`R05`、`R06`、`R07`、`R08`、`R09`、`R10`、`R11`、`R12`、`R13`、`R14`、`R15`、`R16`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P09`、`P10`、`P11`、`P12`），共 446 张独立主图**
+- **已 100% 整批完成并验收封包**：**31 批（`R01`、`R02`、`R03`、`R04`、`R05`、`R06`、`R07`、`R08`、`R09`、`R10`、`R11`、`R12`、`R13`、`R14`、`R15`、`R16`、`R17`、`R18`、`R19`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P09`、`P10`、`P11`、`P12`），共 506 张独立主图**
 - **阶段制作中**：当前已生成的阶段批次均已 100% 补齐并封包转正（零半成品挂账）
-- **剩余待出图数量**：**719 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
-- **本轮更新状态**：2026-12-13 第七波正式封包上线：新增交付 R14（20 张）、R15（20 张）、R16（20 张），累计正式交付 28 / 65 批、446 / 1,165 张独立主图（其中人物立绘与剧情插画 P01–P12 共 146 张已 100% 全部收官；招募横图已交付 R01–R16 共 300 张）。
+- **剩余待出图数量**：**659 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
+- **本轮更新状态**：已完成 R17、R18、R19 三批（伊特鲁里亚与早期罗马共和国、罗马中晚期共和国与凯撒军团、罗马早期帝国元首制军区共 60 张招募横图）独立手绘重制、双档无字盲测质检与封包发布；累计正式交付 31 / 65 批、506 / 1,165 张独立主图（P01–P12 全部 146 张人物与剧情图已 100% 收官，招募横图已完成 R01–R19 共 360 张），持续推进 R20–R53。
 
 ## 已正式交付批次清单
 
@@ -26,6 +26,9 @@
 | **R14** | 地区兵种招募横图 · 达契亚王国与色雷斯下多瑙诸部（unit_410200 至 unit_410219） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R14.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R14.zip) | `abfd3f17f088a626` | [sources/R14.md](./sources/R14.md) |
 | **R15** | 地区兵种招募横图 · 自由日耳曼、马克曼尼与哥特诸部（unit_410220 至 unit_410239） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R15.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R15.zip) | `0624f39918477819` | [sources/R15.md](./sources/R15.md) |
 | **R16** | 地区兵种招募横图 · 博斯普鲁斯王国与萨尔马提亚草原诸部（unit_410240 至 unit_410259） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R16.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R16.zip) | `bae6f4747a65facf` | [sources/R16.md](./sources/R16.md) |
+| **R17** | 地区兵种招募横图 · 伊特鲁里亚十二城联盟与早期罗马共和国（unit_410260 至 unit_410279） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R17.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R17.zip) | `966ef0228ef68cb6` | [sources/R17.md](./sources/R17.md) |
+| **R18** | 地区兵种招募横图 · 罗马共和国军团、同盟邦与凯撒高卢远征军（unit_410280 至 unit_410299） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R18.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R18.zip) | `6f0df8b4821e7960` | [sources/R18.md](./sources/R18.md) |
+| **R19** | 地区兵种招募横图 · 罗马早期帝国中枢、东方与多瑙阿尔卑斯军区（unit_410300 至 unit_410319） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R19.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R19.zip) | `84af46a216e60118` | [sources/R19.md](./sources/R19.md) |
 | **P01** | 战场人物（首批）（斯特拉托克勒斯 (54654) 至 索西比乌斯 (55394)） | 4 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P01.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P01.zip) | `9e0a36922197091c` | [sources/P01.md](./sources/P01.md) |
 | **P02** | 剧情人物（伯纳德·劳·蒙哥马利 (3882) 至 海因里希 (12751)，含范天顺、牛富） | 6 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P02.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P02.zip) | `a890e3e9017174c3` | [sources/P02.md](./sources/P02.md) |
 | **P03** | 战场人物（朱巴一世 (54001) 至 普雷佩劳斯 (54027)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P03.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P03.zip) | `c8f7b4a76d2cd367` | [sources/P03.md](./sources/P03.md) |
