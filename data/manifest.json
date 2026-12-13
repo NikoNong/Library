@@ -2,8 +2,8 @@
   "project": "ANANKE（天命之轮）European War VI: Purgatory 美术重绘 R2",
   "total_batches": 65,
   "total_images": 1165,
-  "completed_batches": 5,
-  "completed_images": 38,
+  "completed_batches": 6,
+  "completed_images": 54,
   "updated_at": "2026-12-13",
   "batches": [
     {
@@ -65,6 +65,18 @@
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P03.md",
       "sha256": "c8f7b4a76d2cd367c10c4f8abb5eacd7143d0a94dca7aa480b8c2b84e7664751",
       "size_human": "20.66 MB"
+    },
+    {
+      "batch_id": "R02",
+      "title": "基础新增兵种横图",
+      "count": 16,
+      "scope": "迈锡尼重装矛兵 (unit_400001) 至 吕基亚青铜重步兵 (unit_400022)（16 张）",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R02.zip",
+      "preview_url": "./previews/R02_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R02.md",
+      "sha256": "8432809f70733fbf7085890b649aa10b4b63602f37b4ff5021a72c0557760db2",
+      "size_human": "30.46 MB"
     }
   ]
 }
