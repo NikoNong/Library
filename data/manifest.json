@@ -2,8 +2,8 @@
   "project": "ANANKE（天命之轮）European War VI: Purgatory 美术重绘 R2",
   "total_batches": 65,
   "total_images": 1165,
-  "completed_batches": 49,
-  "completed_images": 845,
+  "completed_batches": 53,
+  "completed_images": 925,
   "updated_at": "2026-12-13",
   "batches": [
     {
@@ -569,6 +569,54 @@
       "sha256": "e20eb8b35b523a630feac3064a5a76ae7af67d76a873a2684ca2d4546b6b88f5",
       "preview_url": "./previews/R37_qc.jpg",
       "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R37.md"
+    },
+    {
+      "batch_id": "R38",
+      "title": "本地专名兵种招募横图（晚青铜时代 BC 1185 与古风盛期 BC 550）",
+      "count": 20,
+      "scope": "recruit/unit_411145.png – unit_411151.png, unit_411155.png – unit_411167.png",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R38.zip",
+      "preview_url": "./previews/R38_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R38.md",
+      "sha256": "613764b0056d5a283868c09b581dca29b87460ff6e7d3729349d625ff2942966",
+      "size_human": "42.54 MB"
+    },
+    {
+      "batch_id": "R39",
+      "title": "本地专名兵种招募横图（古风盛期 BC 550 与希波战争时代 BC 480）",
+      "count": 20,
+      "scope": "recruit/unit_411168.png – unit_411186.png, unit_411190.png",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R39.zip",
+      "preview_url": "./previews/R39_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R39.md",
+      "sha256": "25006a2c65327dca843ef11346a4a6a3cbfa883021a65ba4a30a357cdc8e5924",
+      "size_human": "42.54 MB"
+    },
+    {
+      "batch_id": "R40",
+      "title": "本地专名兵种招募横图（希波战争时代 BC 480 西欧、意大利、巴尔干与黑海草原）",
+      "count": 20,
+      "scope": "recruit/unit_411191.png – unit_411210.png",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R40.zip",
+      "preview_url": "./previews/R40_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R40.md",
+      "sha256": "faee87cca7d63247e52f11c5842d54051b7ab791039c036b3c945347d9e8db75",
+      "size_human": "41.90 MB"
+    },
+    {
+      "batch_id": "R41",
+      "title": "本地专名兵种招募横图（希波战争 BC 480 近东诸行省与亚历山大东征 BC 334 欧洲诸部）",
+      "count": 20,
+      "scope": "recruit/unit_411211.png – unit_411221.png, unit_411225.png – unit_411233.png",
+      "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG",
+      "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R41.zip",
+      "preview_url": "./previews/R41_qc.jpg",
+      "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R41.md",
+      "sha256": "8c7445ca1aa68ba8051d97af7c3a9c43ebd12c0e0e36fb04d784a344a92146a6",
+      "size_human": "42.82 MB"
     },
     {
       "batch_id": "P01",
