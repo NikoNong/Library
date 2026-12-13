@@ -78,5 +78,16 @@
       "sha256": "8432809f70733fbf7085890b649aa10b4b63602f37b4ff5021a72c0557760db2",
       "size_human": "30.46 MB"
     }
-  ]
+  ],
+  "wip_images_staged": 13,
+  "wip_batch": {
+    "batch_id": "P04-WIP",
+    "title": "战场人物（阶段存档 13/15，待配额恢复补齐后 2 张）",
+    "count": 13,
+    "scope": "已完成 54031 卡山德 至 54337 阿斯卡尼乌斯（待补 54338 阿卡忒斯、54340 图尔努斯）",
+    "spec": "1120 × 1200 px · sRGB · RGBA 真透明 PNG（未计入正式完成总数）",
+    "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P04-WIP-13of15.zip",
+    "preview_url": "./previews/P04_wip_qc.jpg",
+    "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/P04_WIP.md"
+  }
 }
