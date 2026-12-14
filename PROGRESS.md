@@ -1,10 +1,10 @@
 # ANANKE（天命之轮）R2 美术重绘全量进度与如实记录总表
 
 - **工单基准**：`逐图工单.csv`（R2 唯一有效清单：65 批、1,165 张独立主图）
-- **已 100% 整批完成并验收封包**：**53 批（`R01`、`R02`、`R03`、`R04`、`R05`、`R06`、`R07`、`R08`、`R09`、`R10`、`R11`、`R12`、`R13`、`R14`、`R15`、`R16`、`R17`、`R18`、`R19`、`R20`、`R21`、`R22`、`R23`、`R24`、`R25`、`R26`、`R27`、`R28`、`R29`、`R30`、`R31`、`R32`、`R33`、`R34`、`R35`、`R36`、`R37`、`R38`、`R39`、`R40`、`R41`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P09`、`P10`、`P11`、`P12`），共 925 张独立主图**
+- **已 100% 整批完成并验收封包**：**57 批（`R01`、`R02`、`R03`、`R04`、`R05`、`R06`、`R07`、`R08`、`R09`、`R10`、`R11`、`R12`、`R13`、`R14`、`R15`、`R16`、`R17`、`R18`、`R19`、`R20`、`R21`、`R22`、`R23`、`R24`、`R25`、`R26`、`R27`、`R28`、`R29`、`R30`、`R31`、`R32`、`R33`、`R34`、`R35`、`R36`、`R37`、`R38`、`R39`、`R40`、`R41`、`R42`、`R43`、`R44`、`R45`、`P01`、`P02`、`P03`、`P04`、`P05`、`P06`、`P07`、`P08`、`P09`、`P10`、`P11`、`P12`），共 1005 张独立主图**
 - **阶段制作中**：当前已生成的阶段批次均已 100% 补齐并封包转正（零半成品挂账）
-- **剩余待出图数量**：**240 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
-- **本轮更新状态**：已完成第十四波 R38、R39、R40、R41 共 80 张本地专名兵种招募横图独立重绘、双尺度无字缩图质检与封包发布（累计已完成 53 / 65 批、925 / 1,165 张独立主图，总体完成度 79.4%）。
+- **剩余待出图数量**：**160 张**（严格遵守不交占位图、不换色换脸、不拼版代交；无法完成项如实记录，不计入已完成数）
+- **本轮更新状态**：已完成第十五波 R42–R45（80 张专名政体本地兵种横图）独立重绘、双尺度无字盲测质检与封包发布，累计正式交付突破千图大关（57 批 / 1,005 张，完成度 86.3%）；人物立绘与剧情插画 P01–P12（146 张）已 100% 收官，正继续推进第十六波 R46–R49。
 
 ## 已正式交付批次清单
 
@@ -51,6 +51,10 @@
 | **R39** | 本地专名兵种招募横图（古风盛期 BC 550 与希波战争时代 BC 480）（recruit/unit_411168.png – unit_411186.png, unit_411190.png） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R39.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R39.zip) | `25006a2c65327dca` | [sources/R39.md](./sources/R39.md) |
 | **R40** | 本地专名兵种招募横图（希波战争时代 BC 480 西欧、意大利、巴尔干与黑海草原）（recruit/unit_411191.png – unit_411210.png） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R40.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R40.zip) | `faee87cca7d63247` | [sources/R40.md](./sources/R40.md) |
 | **R41** | 本地专名兵种招募横图（希波战争 BC 480 近东诸行省与亚历山大东征 BC 334 欧洲诸部）（recruit/unit_411211.png – unit_411221.png, unit_411225.png – unit_411233.png） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R41.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R41.zip) | `8c7445ca1aa68ba8` | [sources/R41.md](./sources/R41.md) |
+| **R42** | 本地兵种招募横图 · 亚历山大东征（地中海、巴尔干与小亚）（unit_411234 至 unit_411253（20 张）） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R42.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R42.zip) | `e386023a89fcefb4` | [sources/R42.md](./sources/R42.md) |
+| **R43** | 本地兵种招募横图 · 亚历山大东征黎凡特与继业者欧洲地中海（unit_411254..411256、unit_411260..411276（20 张）） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R43.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R43.zip) | `a5aa4ca543a94260` | [sources/R43.md](./sources/R43.md) |
+| **R44** | 本地兵种招募横图 · 继业者环黑海东地中海与布匿西欧（unit_411277..411291、unit_411295..411299（20 张）） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R44.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R44.zip) | `615e85c59d9a3f79` | [sources/R44.md](./sources/R44.md) |
+| **R45** | 本地兵种招募横图 · 第二次布匿战争（欧洲、巴尔干与黑海小亚）（unit_411300 至 unit_411319（20 张）） | 20 | 1832 × 600 px · sRGB · 满幅不透明 PNG | [ANANKE-R2-R45.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R45.zip) | `d7f514224dbf45d0` | [sources/R45.md](./sources/R45.md) |
 | **P01** | 战场人物（首批）（斯特拉托克勒斯 (54654) 至 索西比乌斯 (55394)） | 4 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P01.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P01.zip) | `9e0a36922197091c` | [sources/P01.md](./sources/P01.md) |
 | **P02** | 剧情人物（伯纳德·劳·蒙哥马利 (3882) 至 海因里希 (12751)，含范天顺、牛富） | 6 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P02.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P02.zip) | `a890e3e9017174c3` | [sources/P02.md](./sources/P02.md) |
 | **P03** | 战场人物（朱巴一世 (54001) 至 普雷佩劳斯 (54027)（15 张）） | 15 | 1120 × 1200 px · sRGB · RGBA 真透明 PNG | [ANANKE-R2-P03.zip](https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-P03.zip) | `c8f7b4a76d2cd367` | [sources/P03.md](./sources/P03.md) |
