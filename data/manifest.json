@@ -4,7 +4,7 @@
   "total_images": 1165,
   "completed_batches": 57,
   "completed_images": 1005,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "batches": [
     {
       "batch_id": "R01",
@@ -826,5 +826,18 @@
       "sha256": "d0569a519bfc3fdd5a197de21d52e5112e459062d5ea050a02a558bccaf4d7ed",
       "size_human": "1.92 MB"
     }
-  ]
+  ],
+  "wip_images_staged": 1,
+  "wip_batch": {
+    "batch_id": "R46（阶段 1/20）",
+    "title": "本地兵种招募横图 · 布匿东地中海与凯撒内战西欧及亚得里亚",
+    "count": 1,
+    "scope": "已完成 recruit/unit_411320.png（普鲁西亚斯卫），其余 19 张（411321..411326、411330..411342）待 24 小时滚动配额恢复后补齐转正",
+    "spec": "1832 × 600 px · sRGB · 满幅不透明 PNG · SHA-256: 26175f34197f6ddc…（2.09 MB，未计入整批正式完成数）",
+    "zip_url": "https://github.com/NikoNong/Library/releases/download/ananke-r2-batches/ANANKE-R2-R46-WIP-01of20.zip",
+    "preview_url": "./previews/R46_wip_qc.jpg",
+    "sources_url": "https://github.com/NikoNong/Library/blob/main/sources/R46_wip.md",
+    "sha256": "26175f34197f6ddc141e13abef55074a647d571f8e9a8b0b00989ce44c59a790",
+    "size_human": "2.09 MB"
+  }
 }
